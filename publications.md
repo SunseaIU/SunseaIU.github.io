@@ -1,7 +1,7 @@
 **期刊论文列表**:   
 
-[118] Lingfei Zeng, Hao Liu, Hiromitsu Nishizaki, **Yong Peng**, and Wanzeng Kong. CPM-EA-Net: A CPM-Guided Edge Adapter Network for EEG-based Depression Detection. _IEEE Signal Processing Letters_, accepted, 2026.   
-[117]	Kaiyin Lian, Zhewei Fang, Xiaoxiao Gong, **Yong Peng**, and Wanzeng Kong. SMoE-GL: Hierarchical Brain-Region and Spectral–Spatial Modeling via a Sparse Mixture of Experts for Cross-Subject EEG Decoding. _IEEE Signal Processing Letters_, accepted, 2026.   
+[118] Lingfei Zeng, Hao Liu, Hiromitsu Nishizaki, **Yong Peng**, and Wanzeng Kong. CPM-EA-Net: A CPM-Guided Edge Adapter Network for EEG-based Depression Detection. _IEEE Signal Processing Letters_, DOI:10.1109/LSP.2026.3768126, 2026.   
+[117]	Kaiyin Lian, Zhewei Fang, Xiaoxiao Gong, **Yong Peng**, and Wanzeng Kong. SMoE-GL: Hierarchical Brain-Region and Spectral–Spatial Modeling via a Sparse Mixture of Experts for Cross-Subject EEG Decoding. _IEEE Signal Processing Letters_, DOI:10.1109/LSP.2026.3768130, 2026.   
 [116]	Yuhang Ming, Minyang Xu, Jianzhu Huai, Xingrui Yang, **Yong Peng**, and Wanzeng Kong. AEGIS-Net++: Rotation-Invariant Multi-Level Feature Aggregation with Attention Guidance for Indoor Place Recognition. _ENGINEERING Information Technology & Electronic Engineering_, accepted, 2026.   
 [115]	Fangyao Shen, Zihan Yang, Luyun Wang, Yong Peng and Wanzeng Kong. TFF-RCA: A Self-Supervised Representation Model for EEG Emotion Recognition Based on Adaptive Temporal Feature Fusion and Region-aware Channel Aggregation. _Journal of King Saud University-Computer and Information Sciences_, accepted, 2026.   
 [114]	Yuhang Ming, Tingkang Xi, Xingrui Yang, Lixin Yang, **Yong Peng**, Cewu Lu, Wanzeng Kong. VFM-Recon: Unlocking Cross-Domain Scene-Level Neural Reconstruction with Scale-Aligned Foundation Priors. _IEEE Robotics and Automation Letters_, DOI:10.1109/LRA.2026.3761285, 2026.   
